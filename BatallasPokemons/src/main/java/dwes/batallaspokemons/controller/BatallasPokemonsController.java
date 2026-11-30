@@ -1,7 +1,7 @@
-package dwes.batallaspokemons.Controller;
+package dwes.batallaspokemons.controller;
 
 
-import dwes.batallaspokemons.Pokemon;
+import dwes.batallaspokemons.model.Pokemon;
 import dwes.batallaspokemons.PokemonLector;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -15,18 +15,30 @@ import java.util.List;
 @Controller
 public class BatallasPokemonsController {
 
-    private final PokemonLector lector = new PokemonLector();
+    private  PokemonLector lector = new PokemonLector();
 
+    @GetMapping("/")
+    public String incio(){
+        return "index";
+    }
+
+    @PostMapping("/")
+    public String procesarNombre(@RequestParam String trainer, Model model){
+        if(trainer == null || trainer.trim().length() < 3 || trainer.trim().length() > 15){
+            model.addAttribute("error", "El nombre debe de tener un minimo de 3 caracteres" +
+                    "y un maximo de 15 caracteres");
+            return "index";
+        }
+        return "redirect:/pokemons";
+    }
     @GetMapping ("/pokemons")
     public String listar(Model model){
-    List<Pokemon> lista = lector.cargarPokemon();
-    model.addAttribute("pokemons", lista);
-        return "pokemons";
+    model.addAttribute("pokemons", lector.getPokemons());
+    return "pokemons";
     }
 
     @GetMapping ("/pokemons/{id}")
     public String detallesPokemons(@PathVariable int id, Model model){
-
         List <Pokemon> lista = lector.cargarPokemon();
 
         Pokemon encontrado = null;
@@ -47,24 +59,9 @@ public class BatallasPokemonsController {
         }
 
     }
-
     @GetMapping ("/notfound")
     public String noEncontrado(){
             return "notfound";
-    }
-
-    @GetMapping ("/")
-    public String paginaInicio(){
-        return "index";
-    }
-    @PostMapping("/")
-    public String procesarNombre(@RequestParam String nombre, Model model){
-        if(nombre == null || nombre.trim().length() < 3 || nombre.trim().length() >  15){
-            model.addAttribute("error", "El nombre debe tener entre 3 y 15 caracteres");
-            return "index";
-        }
-
-        return "redirect:/pokemons";
     }
 
 }

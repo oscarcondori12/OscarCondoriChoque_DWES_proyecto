@@ -1,4 +1,4 @@
-package dwes.batallaspokemons;
+package dwes.batallaspokemons.model;
 
 import java.util.List;
 

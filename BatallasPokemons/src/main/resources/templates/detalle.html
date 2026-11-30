@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
     <title>Detalles del Pokémon</title>
 </head>
 <body>
@@ -30,6 +31,17 @@
         <span th:if = "${pokemon.weight >= 100 and pokemon.weight <=500 }">Normal</span>
         <span th:if = "${pokemon.weight > 500}">Pesado</span>
     </td>
+    </tr>
+    <tr>
+        <td>Tipos</td>
+        <td>
+           <span th:each="tipo : ${pokemon.types}">
+    <span class="type-badge"
+          th:classappend="'type-' + ${tipo}"
+          th:text="${tipo}">
+    </span>
+</span>
+        </td>
     </tr>
 </table>
 
