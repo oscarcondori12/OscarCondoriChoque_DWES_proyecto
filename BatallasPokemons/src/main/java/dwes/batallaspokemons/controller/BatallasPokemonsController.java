@@ -37,27 +37,16 @@ public class BatallasPokemonsController {
     return "pokemons";
     }
 
-    @GetMapping ("/pokemons/{id}")
-    public String detallesPokemons(@PathVariable int id, Model model){
-        List <Pokemon> lista = lector.cargarPokemon();
+    @GetMapping("/pokemons/{id}")
+    public String detallesPokemons(@PathVariable Long id, Model model) {
+        Pokemon pokemon = lector.getById(id);
 
-        Pokemon encontrado = null;
-        boolean hayPokemon = false;
-        for(Pokemon pokemon : lista){
-            if (pokemon.getId() == id){
-               encontrado = pokemon;
-               hayPokemon = true;
-               break;
-            }
-        }
-
-        if (encontrado != null) {
-            model.addAttribute("pokemon", encontrado);
+        if (pokemon != null) {
+            model.addAttribute("pokemon", pokemon);
             return "detalle";
-        } else{
+        } else {
             return "redirect:/notfound";
         }
-
     }
     @GetMapping ("/notfound")
     public String noEncontrado(){

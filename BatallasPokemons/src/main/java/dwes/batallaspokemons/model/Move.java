@@ -6,6 +6,7 @@ public class Move {
     private String url;
     private int power;
     private String type;
+    private Integer accuracy;
 
     public String getUrl() {
         return url;
@@ -37,5 +38,13 @@ public class Move {
 
     public void setType(String type) {
         this.type = type;
+    }
+
+    public Integer getAccuracy() {
+        return accuracy;
+    }
+
+    public void setAccuracy(Integer accuracy) {
+        this.accuracy = accuracy;
     }
 }
