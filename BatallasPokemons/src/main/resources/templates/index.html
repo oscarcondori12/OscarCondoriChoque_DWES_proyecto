@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Batallas Pokémon</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div th:replace="~{fragments :: menu}"></div>
+
+<h1>Batallas Pokémon</h1>
+<p class="bienvenida">Bienvenido. Introduce tu nombre de entrenador para continuar</p>
+
+<div class="inicio-contenido">
+    <form th:action="@{/}" method="post">
+        <label for="trainer"><strong>Nombre del entrenador:</strong></label><br>
+        <input type="text" id="trainer" name="trainer" required>
+        <button type="submit">Continuar</button>
+        <p th:if="${error}" th:text="${error}" class="error"></p>
+    </form>
+
+    <img th:src="@{/images/pokemonicono.png}" alt="Pokémon" width="180">
+</div>
+
+<div th:replace="~{fragments :: footer}"></div>
+</body>
+</html>
