@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="606540ee-52a1-4815-a3de-40e816a453eb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;oscarcondori12&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/oscarcondori12/OscarCondoriChoque_DWES_proyecto.git&quot;,
+    &quot;accountId&quot;: &quot;c7424698-7b5d-447b-8ec6-4edaca4125e6&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.002315543460121E-291" />
+      <entry key="S5" value="6.179915557377783E-117" />
+      <entry key="S10" value="7.862244969782073E-59" />
+      <entry key="S30" value="4.4993707647759083E-20" />
+      <entry key="S60" value="2.5468979619269373E-10" />
+      <entry key="M2" value="2.3771385278864388E-5" />
+      <entry key="M5" value="0.04335856377559658" />
+      <entry key="M10" value="1.1786459494053823" />
+      <entry key="M15" value="4.567084723584748" />
+      <entry key="M30" value="20.702509546160762" />
+      <entry key="H1" value="46.80256612274475" />
+      <entry key="H2" value="71.4113961849872" />
+      <entry key="H4" value="88.52610464338474" />
+      <entry key="D1" value="106.072419646845" />
+      <entry key="W1" value="109.42970694166608" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000014071806" />
+      <entry key="M5" value="1.0012877716386972" />
+      <entry key="M10" value="1.221067084252158" />
+      <entry key="M15" value="2.3408208583194354" />
+      <entry key="M30" value="9.530463325356529" />
+      <entry key="H1" value="22.91562481042753" />
+      <entry key="H2" value="36.28977016591071" />
+      <entry key="H4" value="45.832803650130884" />
+      <entry key="D1" value="55.761082946380036" />
+      <entry key="W1" value="57.674562309956286" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0021973798529078313" />
+      <entry key="MS500" value="0.2940228125727412" />
+      <entry key="S2" value="0.7363685927723504" />
+      <entry key="S5" value="0.8847857160166289" />
+      <entry key="S10" value="0.9406304885642549" />
+      <entry key="S30" value="0.9798050731854991" />
+      <entry key="S60" value="0.9898510361076721" />
+      <entry key="M2" value="0.994936207301271" />
+      <entry key="M5" value="1.042527241765766" />
+      <entry key="M10" value="2.397557348158645" />
+      <entry key="M15" value="6.903888244157089" />
+      <entry key="M30" value="30.22377872665989" />
+      <entry key="H1" value="69.70724372562533" />
+      <entry key="H2" value="107.692578752688" />
+      <entry key="H4" value="134.3535120854392" />
+      <entry key="D1" value="161.83241289619488" />
+      <entry key="W1" value="167.10410835133067" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MpgcK3OkZEmbmGIimWRyzqA4Gy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.BatallasPokemonsApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "#1 on feature/fase1",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/oscar.abel.condorich/Desktop/oscarCondoriChoque_DWES_proyecto",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\oscar.abel.condorich\Desktop\oscarCondoriChoque_DWES_proyecto\BatallasPokemons\src\main\resources\static\images" />
+      <recent name="C:\Users\oscar.abel.condorich\Desktop\oscarCondoriChoque_DWES_proyecto\BatallasPokemons\src\main\resources\static\css" />
+      <recent name="C:\Users\oscar.abel.condorich\Desktop\oscarCondoriChoque_DWES_proyecto\BatallasPokemons\src\main\resources\static" />
+      <recent name="C:\Users\oscar.abel.condorich\Desktop\oscarCondoriChoque_DWES_proyecto\BatallasPokemons\src\main\resources\data" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="606540ee-52a1-4815-a3de-40e816a453eb" name="Changes" comment="" />
+      <created>1796053000401</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796053000401</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

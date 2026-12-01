@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+    <title>Detalles del Pokémon</title>
+</head>
+<body>
+<div th:replace="~{fragments :: menu}"></div>
+
+<h1>Detalles del Pokémon</h1>
+
+<h2 th:text="${pokemon.name}">Nombre</h2>
+<img th:src="${pokemon.sprites.front_default}" alt="Pokémon" width="150">
+
+<table>
+    <tr>
+        <td>Altura</td>
+        <td th:text="${pokemon.height}">0</td>
+    </tr>
+    <tr>
+        <td>Peso</td>
+        <td th:text="${pokemon.weight}">0</td>
+    </tr>
+    <tr>
+        <td>Categoría</td>
+        <td>
+            <span th:if="${pokemon.weight < 100}">Ligero</span>
+            <span th:if="${pokemon.weight >= 100 and pokemon.weight <= 500}">Normal</span>
+            <span th:if="${pokemon.weight > 500}">Pesado</span>
+        </td>
+    </tr>
+    <tr>
+        <td>Tipos</td>
+        <td>
+            <span th:each="tipo : ${pokemon.types}">
+                <span class="type-badge"
+                      th:classappend="'type-' + ${tipo}"
+                      th:text="${tipo}">
+                </span>
+            </span>
+        </td>
+    </tr>
+</table>
+
+<h3>Estadísticas</h3>
+<table>
+    <tr th:each="stat : ${pokemon.stats}">
+        <td th:text="${stat.name}">hp</td>
+        <td th:text="${stat.value}">0</td>
+    </tr>
+</table>
+
+<h3>Ataques</h3>
+<table>
+    <thead>
+    <tr>
+        <th>Nombre</th>
+        <th>Tipo</th>
+        <th>Poder</th>
+        <th>Precisión</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="move : ${pokemon.moves}">
+        <td th:text="${move.name}">move</td>
+        <td>
+            <span class="type-badge"
+                  th:classappend="'type-' + ${move.type}"
+                  th:text="${move.type}"></span>
+        </td>
+        <td th:text="${move.power}">0</td>
+        <td th:text="${move.accuracy != null ? move.accuracy : '-'}">0</td>
+    </tr>
+    </tbody>
+</table>
+
+<br>
+<a th:href="@{/pokemons}">Volver al listado</a>
+
+<div th:replace="~{fragments :: footer}"></div>
+</body>
+</html>
